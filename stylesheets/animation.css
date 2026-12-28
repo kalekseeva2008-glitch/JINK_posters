@@ -20,6 +20,12 @@
   }
 }
 
+@media screen and (max-width: 600px) {
+  h1.name span {
+    font-size: 4vw;
+  }
+}
+
 .note {
   opacity: 0;
   animation: notes-fall 4s linear infinite;
@@ -614,10 +620,4 @@
 }
 .t-40 {
   animation-duration: 3.7s;
-}
-.t-41 {
-  animation-duration: 2.5s;
-}
-.t-42 {
-  animation-duration: 1.5s;
 }

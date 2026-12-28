@@ -522,11 +522,11 @@ body {
   left: 60%;
   top: 40%;
 }
+
 .cell-waves {
   height: 25vw;
   background-color: white;
 }
-
 .wave-1 {
   background-position: -0.77vw -14.64vw;
 }
@@ -727,7 +727,22 @@ body {
   left: 89.5%;
   top: 84.8%;
 }
-
+.t-37 {
+  left: 28%;
+  top: 5.3%;
+}
+.t-38 {
+  left: 27.2%;
+  top: 45.3%;
+}
+.t-39 {
+  left: 89.8%;
+  top: 44.4%;
+}
+.t-40 {
+  left: 39.9%;
+  top: 64.1%;
+}
 .cell-cassettes {
   height: 30vw;
   background-color: black;
@@ -761,4 +776,12 @@ body {
   left: 10%;
   top: 52%;
   width: 17vw;
+}
+.cassette-4 {
+  left: 50%;
+  top: 32%;
+  width: 27vw;
+}
+.none {
+  display: none;
 }

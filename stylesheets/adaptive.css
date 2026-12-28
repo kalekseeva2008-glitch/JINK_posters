@@ -1,0 +1,200 @@
+@media screen and (max-width: 600px) {
+  .logo {
+    display: none;
+  }
+  header {
+    justify-content: center;
+    bottom: 0;
+    top: auto;
+    border-top: 1px solid #e2e2e2;
+  }
+  .menu {
+    bottom: 0;
+    justify-content: center;
+  }
+  .name {
+    font-size: 3vw;
+  }
+
+  .cell {
+    width: 100%;
+    height: 50vw;
+  }
+  .none {
+    display: block;
+  }
+
+  .disc {
+    width: 28vw;
+    height: 28vw;
+    background-size: 310.69vw 106.85vw;
+    background-position: -9.97vw -7.28vw;
+    animation-name: disc-spin-mobile;
+  }
+
+  .disc-1 {
+    left: 4%;
+    top: 12%;
+  }
+
+  .disc-2 {
+    left: 36%;
+    top: 36%;
+  }
+
+  .disc-3 {
+    left: 68%;
+    top: 8%;
+  }
+
+  .wave {
+    background-size: 420.16vw 117.1vw;
+  }
+
+  .wave-1 {
+    background-position: -1.53vw -29.27vw;
+  }
+  .wave-2 {
+    background-position: -104.6vw -29.27vw;
+  }
+  .wave-3 {
+    background-position: -207.66vw -29.27vw;
+  }
+  .wave-4 {
+    background-position: -310.73vw -29.27vw;
+  }
+
+  .triangle {
+    width: 6vw;
+    height: 5.84vw;
+  }
+
+  .cassette-1 {
+    left: 9%;
+    top: 8%;
+    width: 24vw;
+  }
+
+  .cassette-2 {
+    left: 38%;
+    top: 8%;
+    width: 24vw;
+  }
+
+  .cassette-3 {
+    left: 67%;
+    top: 8%;
+    width: 24vw;
+  }
+
+  .cassette-4 {
+    left: 9%;
+    top: 55%;
+    width: 24vw;
+  }
+
+  .cassette-5 {
+    left: 38%;
+    top: 55%;
+    width: 24vw;
+  }
+
+  .cassette-6 {
+    left: 67%;
+    top: 55%;
+    width: 24vw;
+  }
+
+  .note {
+    width: 30px;
+    bottom: -5px;
+  }
+
+  .note-2,
+  .note-7,
+  .note-12,
+  .note-17,
+  .note-22,
+  .note-26,
+  .note-30,
+  .note-35,
+  .note-41,
+  .note-45,
+  .note-50,
+  .note-54 {
+    width: 45px;
+  }
+
+  .note-58,
+  .note-63,
+  .note-67,
+  .note-72,
+  .note-76,
+  .note-81,
+  .note-85,
+  .note-90 {
+    width: 38px;
+  }
+
+  .note-16,
+  .note-25,
+  .note-34,
+  .note-43,
+  .note-52,
+  .note-61,
+  .note-70,
+  .note-79,
+  .note-88 {
+    bottom: -18px;
+  }
+
+  .note-7 {
+    bottom: -28px;
+  }
+
+  .name {
+    font-size: 7vw;
+  }
+
+  .keys {
+    height: 20vw;
+  }
+}
+@keyframes disc-spin-mobile {
+  0% {
+    background-position: -9.97vw -7.28vw;
+  }
+  9.09% {
+    background-position: -63.06vw -10.64vw;
+  }
+  18.18% {
+    background-position: -112.56vw -10.64vw;
+  }
+  27.27% {
+    background-position: -166.32vw -11.09vw;
+  }
+  36.36% {
+    background-position: -214.48vw -11.31vw;
+  }
+  45.45% {
+    background-position: -264.21vw -11.98vw;
+  }
+  54.55% {
+    background-position: -9.07vw -60.37vw;
+  }
+  63.64% {
+    background-position: -57.68vw -62.61vw;
+  }
+  72.73% {
+    background-position: -112.11vw -60.37vw;
+  }
+  81.82% {
+    background-position: -160.72vw -62.16vw;
+  }
+  90.91% {
+    background-position: -213.14vw -61.71vw;
+  }
+  100% {
+    background-position: -9.97vw -7.28vw;
+  }
+}
